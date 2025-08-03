@@ -1,4 +1,4 @@
-DAMPAK SOSIAL MEDIA TERHADAP KESEHATAN MENTAL DAN JAM TIDUR PADA REMAJA
+Adiksi media sosial terhadap remaja
 
 Selamat datang di capstone project Muhammad Syahin. pada projek ini saya akan menganalisa dampak sosial media terhadap kesehatan mental dan jam tidur pada remaja.
 
